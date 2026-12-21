@@ -1,0 +1,4 @@
+Standing rule: work all new free make.fun bounties, skip paid ones, build fresh
+original code, verify all checks green, submit and report results only.
+This entry: Text From Dad (u-ikancesi-text-from-dad-3289d175) — one dad text
+reply, 160 characters or fewer, written by main.py to /output/entry.txt.
